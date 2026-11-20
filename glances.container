@@ -21,10 +21,9 @@ UserNS=auto
 NoNewPrivileges=true
 DropCapability=all
 
-HealthStartupCmd=wget --no-verbose --tries=1 --spider http://127.0.0.1:61208/api/4/status || exit 1
+HealthCmd=wget --no-verbose --tries=1 --spider http://127.0.0.1:61208/api/4/status || exit 1
 HealthStartupInterval=5s
 HealthStartupTimeout=5s
-HealthCmd=wget --no-verbose --tries=1 --spider http://127.0.0.1:61208/api/4/status || exit 1
 HealthInterval=60s
 HealthTimeout=5s
 HealthOnFailure=kill
