@@ -13,7 +13,7 @@ Environment=GLANCES_OPT="-w --disable-webui --password"
 
 ReadOnly=true
 ReadOnlyTmpfs=false
-Tmpfs=/tmp:noexec,nosuid
+Tmpfs=/tmp:noexec,nosuid,nodev
 
 User=1000
 Group=1000
